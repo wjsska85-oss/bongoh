@@ -3,14 +3,16 @@
 ## 설치
 
 ```bash
-pip install git+https://github.com/wjsska85-oss/bongoh@v0.1.0
+pip install git+https://github.com/wjsska85-oss/bongoh@v0.2.0
 ```
 
 ## 사용법
 
 ```bash
-bongoh --version
-python -m bongoh
+bongoh --version          # 버전 출력
+bongoh hello 철수         # 안녕하세요, 철수님!
+bongoh a.txt b.txt        # 파일별 줄 수 (예: "3 a.txt")
+python -m bongoh hello 철수
 ```
 
 ## 개발
